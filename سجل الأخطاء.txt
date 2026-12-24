@@ -1,0 +1,83 @@
+2026-12-16T17:35:32.570Z Error: الرقم السري للمدير غلط
+    at Object.feedBox (C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:259:32)
+    at C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:280:119
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:107269)
+    at Session.emit (node:events:519:28)
+2026-12-16T17:35:41.380Z Error: الرقم السري للمدير غلط
+    at Object.feedBox (C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:259:32)
+    at C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:280:119
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:107269)
+    at Session.emit (node:events:519:28)
+2026-12-17T20:04:47.568Z Error: ENOENT: no such file or directory, open 'C:\Users\Asus\Downloads\تحديث برنامج الصندوق 3.0.0.sandouq'
+    at Object.readFileSync (node:fs:441:20)
+    at t.readFileSync (node:electron/js2c/node_init:2:11013)
+    at readUpd (C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:379:43)
+    at C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:392:52
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:107269)
+    at Session.emit (node:events:519:28)
+2026-12-19T07:38:39.427Z Error: ENOENT: no such file or directory, open 'C:\Users\Asus\Downloads\تحديث برنامج الصندوق 3.0.1.sandouq'
+    at Object.readFileSync (node:fs:441:20)
+    at t.readFileSync (node:electron/js2c/node_init:2:11013)
+    at readUpd (C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:379:43)
+    at C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:392:52
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:107269)
+    at Session.emit (node:events:519:28)
+2026-12-19T08:41:08.364Z Error: ENOENT: no such file or directory, open 'C:\Users\Asus\Downloads\تحديث برنامج الصندوق 3.0.3.sandouq'
+    at Object.readFileSync (node:fs:441:20)
+    at t.readFileSync (node:electron/js2c/node_init:2:11013)
+    at readUpd (C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:379:43)
+    at C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:392:52
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:107269)
+    at Session.emit (node:events:519:28)
+2026-12-19T15:20:29.204Z Error: ENOENT: no such file or directory, open 'C:\Users\Asus\Downloads\تحديث برنامج الصندوق 3.3.1.sandouq'
+    at Object.readFileSync (node:fs:441:20)
+    at t.readFileSync (node:electron/js2c/node_init:2:11013)
+    at readUpd (C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:379:43)
+    at C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:392:52
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:107269)
+    at Session.emit (node:events:519:28)
+2026-12-21T17:25:47.983Z Error: ENOENT: no such file or directory, open 'C:\Users\Asus\Downloads\تحديث برنامج الصندوق 3.3.28.sandouq'
+    at Object.readFileSync (node:fs:441:20)
+    at t.readFileSync (node:electron/js2c/node_init:2:11013)
+    at readUpd (C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:495:43)
+    at C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:508:52
+    at C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:106:129
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:107269)
+    at Session.emit (node:events:519:28)
+2026-12-21T17:30:16.515Z Error: ENOENT: no such file or directory, open 'C:\Users\Asus\Downloads\تحديث برنامج الصندوق 3.3.29.sandouq'
+    at Object.readFileSync (node:fs:441:20)
+    at t.readFileSync (node:electron/js2c/node_init:2:11013)
+    at readUpd (C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:526:43)
+    at C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:539:52
+    at C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:132:129
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:107269)
+    at Session.emit (node:events:519:28)
+2026-12-21T19:21:44.485Z Error: ENOENT: no such file or directory, open 'C:\Users\Asus\Downloads\تحديث برنامج الصندوق 3.3.31.sandouq'
+    at Object.readFileSync (node:fs:441:20)
+    at t.readFileSync (node:electron/js2c/node_init:2:11013)
+    at _0x452592 (C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:1:331037)
+    at Object.aGBdH (C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:1:339120)
+    at C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:1:339441
+    at Object.fPtAA (C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:1:134615)
+    at C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:1:134878
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:107269)
+    at Session.emit (node:events:519:28)
+2026-12-21T20:11:37.087Z Error: ENOENT: no such file or directory, open 'C:\Users\Asus\Downloads\تحديث برنامج الصندوق 3.3.34.sandouq'
+    at Object.readFileSync (node:fs:441:20)
+    at t.readFileSync (node:electron/js2c/node_init:2:11013)
+    at _0x16d848 (C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:1:248364)
+    at Object.PzhOr (C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:1:256183)
+    at C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:1:256752
+    at C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:1:53639
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:107269)
+    at Session.emit (node:events:519:28)
+2026-12-23T11:09:28.003Z Error: ENOENT: no such file or directory, open 'C:\Users\Asus\Downloads\تحديث برنامج الصندوق 3.3.39.sandouq'
+    at Object.readFileSync (node:fs:441:20)
+    at t.readFileSync (node:electron/js2c/node_init:2:11013)
+    at _0x57e589 (C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:1:335394)
+    at Object.tIfUx (C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:1:346372)
+    at C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:1:346655
+    at Object.vZGFM (C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:1:56318)
+    at C:\Users\Asus\AppData\Roaming\برنامج الصندوق\update\main.js:1:56580
+    at Session.<anonymous> (node:electron/js2c/browser_init:2:107269)
+    at Session.emit (node:events:519:28)
