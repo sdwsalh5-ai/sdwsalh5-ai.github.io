@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دليل استخدام برنامج الصندوق | الصرافة والحوالات والوكلاء — صالح أنس سعدو</title>
+  <meta name="description" content="الدليل الرسمي الشامل لاستخدام برنامج الصندوق (Sandouq) الإصدار 3.5.0: الصندوق اليومي، التصريف وتجزئة الباقي، الحوالات الصادرة والواردة، الوكلاء والذمم، والنسخ الاحتياطي. تطوير صالح أنس سعدو.">
+  <meta name="author" content="صالح أنس سعدو (Saleh Anas Saado)">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://sdwsalh5-ai.github.io/guide.html">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "دليل استخدام برنامج الصندوق — الصندوق اليومي والصرافة والحوالات",
+        "description": "شرح شامل لأقسام وميزات برنامج الصندوق (Sandouq) الإصدار 3.5.0 من تطوير صالح أنس سعدو.",
+        "inLanguage": "ar",
+        "author": {
+          "@type": "Person",
+          "name": "صالح أنس سعدو",
+          "alternateName": "Saleh Anas Saado",
+          "url": "https://sdwsalh5-ai.github.io/about.html"
+        },
+        "url": "https://sdwsalh5-ai.github.io/guide.html"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "من هو مطوّر برنامج الصندوق (Sandouq)؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "مطوّر برنامج الصندوق (Sandouq) هو صالح أنس سعدو (Saleh Anas Saado)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل يعمل برنامج الصندوق دون اتصال بالإنترنت؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم، يعمل برنامج الصندوق بالكامل على جهاز الحاسوب دون الحاجة إلى إنترنت، ويحفظ البيانات في قاعدة بيانات SQLite مشفرة محلياً مع دعم النسخ الاحتياطي التلقائي والسحابي."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "هل يمكن إيقاف قسم الصرافة والحوالات لمن لا يعمل في الصرافة؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم، يوجد خيار وضع الصرافة والحوالات في الإعدادات؛ عند إيقافه تختفي أقسام الحوالات والوكلاء والذمم وتقارير أرباح الصرافة، ويعمل البرنامج كصندوق يومي اعتيادي."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="index.html">
+        <img class="brand__logo" src="assets/logo.png" alt="شعار برنامج الصندوق" width="36" height="36">
+        <span>برنامج الصندوق</span>
+      </a>
+      <nav class="nav" aria-label="التنقل الرئيسي">
+        <a class="nav__link" href="index.html">الرئيسية</a>
+        <a class="nav__link" href="index.html#features">الميزات</a>
+        <a class="nav__link nav__link--active" href="guide.html">دليل الاستخدام</a>
+        <a class="nav__link" href="about.html">عن المطوّر</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container--prose">
+      <h1 class="page-banner__title">دليل استخدام برنامج الصندوق</h1>
+      <p class="page-banner__sub">مرجع عملي شامل لأقسام البرنامج في الإصدار 3.5.0 — تطوير صالح أنس سعدو.</p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container--prose">
+      <nav class="toc-bar" aria-label="فهرس الدليل">
+        <a href="#cashbox">الصندوق اليومي</a>
+        <a href="#exchange">التصريف وتجزئة الباقي</a>
+        <a href="#remittances">الحوالات الصادرة والواردة</a>
+        <a href="#agents">الوكلاء والذمم</a>
+        <a href="#settings">وضع الصرافة والنسخ الاحتياطي</a>
+      </nav>
+
+      <article class="guide-block" id="cashbox">
+        <h2>1. بداية الصندوق واليومية والرصيد الآن</h2>
+        <p>يبدأ العمل اليومي بتحديد أرصدة الافتتاح في شاشة <strong>بداية الصندوق</strong> لكل عملة أو صندوق فعّال، ثم تُسجَّل حركات القبض والدفع والتحويل بين الصناديق من شاشة <strong>اليومية</strong>.</p>
+        <ul>
+          <li>تُظهر شاشة <strong>الرصيد الآن</strong> الرصيد الفعلي لكل صندوق لحظياً مع مقارنة رصيد بداية اليوم وصافي الحركة.</li>
+          <li>يتضمن البرنامج عدّاداً نقدياً سريعاً وشاشة جرد ومطابقة للصندوق، إضافةً إلى إجمالي رأس المال مقوّماً بالدولار عند تفعيل وضع الصرافة.</li>
+          <li>تتيح شاشة <strong>التقارير والبحث</strong> البحث بالتاريخ أو البيان أو الصندوق، وطباعة الكشوف بمقاسات مناسبة للعمل اليومي.</li>
+        </ul>
+      </article>
+
+      <article class="guide-block" id="exchange">
+        <h2>2. قسم التصريف وأسعار الصرف وتجزئة الباقي</h2>
+        <p>يوفر قسم <strong>التصريف</strong> أسعار شراء ومبيع محدثة مع إمكانية تعديلها يدوياً وحساب المبلغ المقابل فوراً أثناء الكتابة.</p>
+        <ul>
+          <li><strong>ترحيل العملية إلى اليومية:</strong> بضغطة زر تُسجَّل حركة الدخول وحركة الخروج معاً في اليومية، مع تنبيه فوري في حال كان أحد الصناديق مخفياً أو غير محدد.</li>
+          <li><strong>تجزئة باقي المبلغ بعملة أخرى:</strong> عند استلام أو دفع جزء من المبلغ بعملة وتغطية الباقي بعملة أخرى (مثل تصريف 100 يورو بقيمة 106 دولار، وقبض 100 دولار مع أخذ الباقي 6 دولار بالليرة السورية)، يحسب البرنامج الباقي تلقائياً ويرحّل القيد الكامل بثلاث حركات متوازنة.</li>
+          <li><strong>سجل صفقات اليوم والربح:</strong> يعرض البرنامج صفقات التصريف اليومية ويحسب صافي الربح بالدولار وبالليرة السورية، مع إمكانية طباعة وصل تصريف (80mm أو A5) وطباعة لوحة أسعار الصرف اليومية على A4.</li>
+        </ul>
+      </article>
+
+      <article class="guide-block" id="remittances">
+        <h2>3. الحوالات الصادرة والواردة</h2>
+        <p>ينظّم قسم <strong>الحوالات</strong> جميع الحوالات الصادرة والواردة بأرقام مرجعية متسلسلة مثل <code>RMT-1</code> مع متابعة فورية للحالة والعمولات.</p>
+        <ol>
+          <li><strong>الحوالة الصادرة:</strong> يُدخل المستخدم بيانات المرسل والمستلم والوجهة والوكيل والمبلغ والعمولة؛ فيدخل المبلغ والعمولة إلى الصندوق ويُسجَّل المبلغ للوكيل في حسابه تلقائياً.</li>
+          <li><strong>الحوالة الواردة:</strong> تُسجَّل بحالة «منتظرة» ويُقيَّد المبلغ والعمولة على الوكيل، وعند حضور المستلم يُضغط زر <strong>تأكيد التسليم</strong> ليخرج المبلغ من الصندوق وتتحول الحالة إلى «مُسلّمة».</li>
+          <li><strong>التراجع والإلغاء والوصولات:</strong> يتيح البرنامج التراجع عن التسليم أو إلغاء الحوالة المنتظرة مع عكس القيود المحاسبية تلقائياً، وطباعة وصل الحوالة بمقاس 80mm الحراري أو A5.</li>
+        </ol>
+      </article>
+
+      <article class="guide-block" id="agents">
+        <h2>4. الوكلاء والذمم متعددة العملات</h2>
+        <p>يخصّص قسم <strong>الوكلاء والذمم</strong> بطاقة لكل وكيل صرافة أو زبون مع الاحتفاظ برصيد مستقل لكل عملة على حدة، مما يمنع أي تشوّه ناتج عن تقلب أسعار الصرف.</p>
+        <ul>
+          <li><strong>سند قبض أو دفع:</strong> تسوية حساب الوكيل أو الزبون بأي عملة مع الترحيل الفوري إلى اليومية وتحديث رصيد العملة المطابقة.</li>
+          <li><strong>كشف الحساب:</strong> استعراض جميع حركات الوكيل مع التاريخ والوقت والمرجع والبيان، وإمكانية طباعة كشف حساب رسمي على ورقة A4.</li>
+        </ul>
+      </article>
+
+      <article class="guide-block" id="settings">
+        <h2>5. وضع الصرافة والنسخ الاحتياطي والتحديث</h2>
+        <p>تجمع شاشة <strong>الإعدادات</strong> كافة خيارات التخصيص والحماية في مكان واحد:</p>
+        <ul>
+          <li><strong>تفعيل أو إيقاف وضع الصرافة والحوالات:</strong> بضغطة زر يمكن إخفاء أقسام الحوالات والوكلاء وإضافات الصرافة لمن يستخدم البرنامج كصندوق يومي فقط.</li>
+          <li><strong>النسخ الاحتياطي والاسترجاع:</strong> حفظ نسخة احتياطية يدوية مشفّرة، واسترجاع أي نسخة سابقة، وتفعيل النسخ التلقائي والنسخ السحابي.</li>
+          <li><strong>التحديث السلس:</strong> يتحقق البرنامج تلقائياً من توفر الإصدارات الجديدة ويثبّت التحديثات دون التأثير على البيانات المخزنة.</li>
+        </ul>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <div class="site-footer__title">برنامج الصندوق (Sandouq)</div>
+        <p class="site-footer__note">جميع الحقوق محفوظة — تطوير: صالح أنس سعدو (Saleh Anas Saado)</p>
+      </div>
+      <div class="site-footer__links">
+        <a href="index.html">الرئيسية</a>
+        <a href="guide.html">دليل الاستخدام</a>
+        <a href="about.html">عن المطوّر</a>
+        <a href="https://github.com/sdwsalh5-ai" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
